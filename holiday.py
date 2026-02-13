@@ -2,7 +2,7 @@
 
 # Function to calculate hotel cost
 def hotel_cost(num_nights):
-    price_per_night = 1200  # You can change this amount
+    price_per_night = 1200  
     return num_nights * price_per_night
 
 
@@ -24,7 +24,7 @@ def plane_cost(city_flight):
 
 # Function to calculate car rental cost
 def car_rental(rental_days):
-    daily_rental_cost = 500  # You can change this amount
+    daily_rental_cost = 500 
     return rental_days * daily_rental_cost
 
 
